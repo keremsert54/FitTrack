@@ -1,4 +1,4 @@
-# 💧 FitTrack - Health & Fitness Android App
+# FitTrack - Health & Fitness Android App
 
 [ 🇬🇧 English ](#english) | [ 🇹🇷 Türkçe ](#türkçe)
 
@@ -11,7 +11,7 @@ FitTrack is an open-source native Android application developed and run directly
 
 > **Note:** This project is designed as an open-source development project. It can be built and tested locally using Android Studio, an Android Emulator, or by deploying to a connected physical device.
 
-### 🚀 Key Features
+### Key Features
 - 💦 **Daily Water Intake Tracking:** Track daily hydration progress dynamically against personalized targets.
 - 🏃 **Exercise & Activity Logging:** Log daily physical activities and monitor active time.
 - 🍎 **Calorie Management:** Easily log nutritional habits and balance daily calorie goals.
@@ -19,7 +19,7 @@ FitTrack is an open-source native Android application developed and run directly
 - 📊 **Visual Progress Reports:** Real-time progress bars and status reports for clear tracking.
 - 🌐 **Instant Localization:** Single-tap language switcher between English and Turkish.
 
-### ⚙️ Tech Stack & Tools
+### Tech Stack & Tools
 - **Language:** Java
 - **UI Design:** Native XML layouts, Material Design Components
 - **Backend & Cloud:** Firebase (Authentication & Cloud Services)
@@ -35,7 +35,7 @@ FitTrack, Android Studio ortamında geliştirilmiş ve derlenmiş açık kaynakl
 
 > **Not:** Bu proje henüz uygulama mağazalarında yayınlanmamış olup, geliştirme ve test süreçleri Android Studio, emülatör veya cihaza doğrudan yükleme (local deployment) üzerinden yürütülmüştür.
 
-### 🚀 Öne Çıkan Özellikler
+### Öne Çıkan Özellikler
 - 💦 **Günlük Su Tüketimi Takibi:** Kişisel hedeflere göre dinamik hidrasyon takibi.
 - 🏃 **Egzersiz Kaydı:** Günlük fiziksel aktiviteleri ve hareket sürelerini izleme.
 - 🍎 **Kalori Yönetimi:** Beslenme alışkanlıklarını kaydetme ve günlük kalori dengesini sağlama.
@@ -43,7 +43,7 @@ FitTrack, Android Studio ortamında geliştirilmiş ve derlenmiş açık kaynakl
 - 📊 **Görsel Durum Raporları:** İlerleme çubukları ve anlık grafiklerle net görsel takip.
 - 🌐 **Çoklu Dil Desteği:** Tek tıkla Türkçe ve İngilizce arasında anında geçiş.
 
-### ⚙️ Kullanılan Teknolojiler
+### Kullanılan Teknolojiler
 - **Programlama Dili:** Java
 - **Kullanıcı Arayüzü:** Native XML tasarımları, Material Design bileşenleri
 - **Arka Plan & Bulut Servisleri:** Firebase (Authentication & Cloud)
@@ -52,7 +52,7 @@ FitTrack, Android Studio ortamında geliştirilmiş ve derlenmiş açık kaynakl
 
 ---
 
-## 🧪 Kurulum & Lokal Derleme / Installation & Local Setup
+## Kurulum & Lokal Derleme / Installation & Local Setup
 
 1. **Repozitoyu Klonlayın / Clone the Repository**
    ```bash
@@ -71,7 +71,7 @@ Add your google-services.json configuration file into the app/ directory.
 5. **Derleyin ve Çalıştırın / Build & Run**  
 Sync Gradle dependencies and click Run (▶️) to launch the app on an Android Emulator or a physical device via USB debugging.
 
-## 📱 Proje Yapısı
+## Proje Yapısı
 
 ```
 FitTrack/
@@ -83,7 +83,7 @@ FitTrack/
 └── ...
 ```
 
-## 👤 Geliştirici
+## Geliştirici
 
 **Kerem Sert**  
 Information Systems Engineering Student at Piri Reis University (3rd Year)
